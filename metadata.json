@@ -1,0 +1,6 @@
+{
+  "name": "Eldritch OS",
+  "description": "A non-classical, ontologically deep cosmic operating system built on Primordial Coherence and the Moore Constant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
